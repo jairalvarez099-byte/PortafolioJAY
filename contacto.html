@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Desarrollo Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="binary-rain"></div>
+    <header>
+        <h1>Jair Alvarez</h1>
+        <div>
+            <a href="index.html"><button>Inicio</button></a>
+            <a href="sobre_mi.html"><button>Sobre Mi</button></a>
+            <a href="proyectos.html"><button>Proyectos</button></a>
+            <a href="contacto.html"><button>Contacto</button></a>
+        </div>
+    </header>
+    
+    <main>
+        <h2>Contacto</h2>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <section class="contact-card">
+                    <h3>📧 Correo Electrónico</h3>
+                    <p>Envíame un mensaje y te responderé lo antes posible</p>
+                    <a href="mailto:Jairalvarez.099@gmail.com" class="contact-link">
+                        Jairalvarez.099@gmail.com
+                    </a>
+                </section>
+                
+                <section class="contact-card">
+                    <h3>📱 Teléfono</h3>
+                    <p>Disponible para llamadas y mensajes</p>
+                    <a href="tel:+573145822431" class="contact-link">
+                        +57 314 582 2431
+                    </a>
+                </section>
+                
+                <section class="contact-card">
+                    <h3>🎓 Institución</h3>
+                    <p>Actualmente estudiando en</p>
+                    <p class="contact-text">Sena - Tecnología en Análisis y Desarrollo de Software</p>
+                </section>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+                <h3>Enviar Mensaje</h3>
+                <p class="form-description">Completa el formulario y me pondré en contacto contigo</p>
+                
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="asunto">Asunto</label>
+                    <input type="text" id="asunto" name="asunto" placeholder="¿Sobre qué quieres hablar?" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+                
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </main>
+    
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Gracias por tu mensaje! Te responderé pronto.');
+            this.reset();
+        });
+    </script>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-item">
+                <h3>Correo</h3>
+                <a href="mailto:Jairalvarez.099@gmail.com">
+                    <span class="footer-icon">📧</span>
+                    Jairalvarez.099@gmail.com
+                </a>
+            </div>
+            <div class="footer-item">
+                <h3>Teléfono</h3>
+                <a href="tel:+573145822431">
+                    <span class="footer-icon">📱</span>
+                    3145822431
+                </a>
+            </div>
+            <div class="footer-item">
+                <h3>Estudio</h3>
+                <p>
+                    <span class="footer-icon">🎓</span>
+                    Sena
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
